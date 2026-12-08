@@ -1,12 +1,10 @@
 package main
 
-import (
-	"LeetCodeProblemsGo/LeetCode3364MinimumPositiveSumSubarray"
-)
+import "LeetCodeProblemsGo/LeetCode2256MinimumAverageDifference"
 
 func main() {
 
-	LeetCode3364MinimumPositiveSumSubarray.Calculate()
-	rawScriptName := "1352. Product of the Last K Numbers"
+	LeetCode2256MinimumAverageDifference.Calculate()
+	rawScriptName := "2256. Minimum Average Difference"
 	printScriptName(rawScriptName)
 }
