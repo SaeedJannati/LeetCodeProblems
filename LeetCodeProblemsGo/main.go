@@ -1,10 +1,10 @@
 package main
 
-import "LeetCodeProblemsGo/LeetCode2256MinimumAverageDifference"
+import "LeetCodeProblemsGo/LeetCode3732MaximumProductOfThreeElementsAfterOneReplacement"
 
 func main() {
 
-	LeetCode2256MinimumAverageDifference.Calculate()
-	rawScriptName := "2256. Minimum Average Difference"
+	LeetCode3732MaximumProductOfThreeElementsAfterOneReplacement.Calculate()
+	rawScriptName := "3732. Maximum Product of Three Elements After One Replacement"
 	printScriptName(rawScriptName)
 }
