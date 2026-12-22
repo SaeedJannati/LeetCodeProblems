@@ -5,6 +5,6 @@ import "LeetCodeProblemsGo/LeetCode1844ReplaceAllDigitsWithCharacters"
 func main() {
 
 	LeetCode1844ReplaceAllDigitsWithCharacters.Calculate()
-	rawScriptName := "1961. Check If String Is a Prefix of Array"
+	rawScriptName := "3545. Minimum Deletions for At Most K Distinct Characters"
 	printScriptName(rawScriptName)
 }
